@@ -1,4 +1,5 @@
-﻿using POCOMerger.diff.@base;
+﻿using POCOMerger.definition;
+using POCOMerger.diff.@base;
 using POCOMerger.implementation;
 
 namespace POCOMerger.diff.common
@@ -14,7 +15,7 @@ namespace POCOMerger.diff.common
 
 		#region Implementation of IDiffAlgorithmRules
 
-		public IDiffAlgorithm<TType> GetAlgorithm<TType>()
+		IDiffAlgorithm<TType> IDiffAlgorithmRules.GetAlgorithm<TType>()
 		{
 			return new ClassDiff<TType>(this.aMergerImplementation);
 		}
@@ -23,7 +24,7 @@ namespace POCOMerger.diff.common
 
 		#region Implementation of IAlgorithmRules
 
-		public void Initialize(MergerImplementation mergerImplementation)
+		void IAlgorithmRules.Initialize(MergerImplementation mergerImplementation)
 		{
 			this.aMergerImplementation = mergerImplementation;
 		}
