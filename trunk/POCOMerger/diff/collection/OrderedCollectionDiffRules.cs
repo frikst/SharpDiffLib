@@ -1,7 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 using POCOMerger.definition;
 using POCOMerger.diff.@base;
 using POCOMerger.implementation;
@@ -17,7 +15,7 @@ namespace POCOMerger.diff.collection
 			this.aMergerImplementation = null;
 		}
 
-		#region Implementation of IAlgorithmRules
+		#region Implementation of IDiffAlgorithmRules
 
 		IDiffAlgorithm<TType> IDiffAlgorithmRules.GetAlgorithm<TType>()
 		{
