@@ -103,8 +103,9 @@ namespace POCOMerger.Test.Diff
 		{
 			const string diff =
 				"=1:\r\n" +
-				"\t-Value:b\r\n" +
-				"\t+Value:c";
+				"\t=:\r\n" +
+				"\t\t-Value:b\r\n" +
+				"\t\t+Value:c";
 			var @base = new SampleBase[]
 			{
 				new Sample1 { Id = 1, Value = "a" },
