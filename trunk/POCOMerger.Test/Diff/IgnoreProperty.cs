@@ -59,7 +59,7 @@ namespace POCOMerger.Test.Diff
 		{
 			const string diff = "";
 
-			var @base = new SampleDescendant { Value = "one", Value2 = "three", Value3 = "fife", Value4 = "seven" };
+			var @base = new SampleDescendant { Value = "one", Value2 = "three", Value3 = "five", Value4 = "seven" };
 			var changed = new SampleDescendant { Value = "two", Value2 = "three", Value3 = "six", Value4 = "seven" };
 
 			var ret = Merger.Instance.Partial.Diff(@base, changed);
@@ -77,8 +77,8 @@ namespace POCOMerger.Test.Diff
 				"-Value4:seven\r\n" +
 				"+Value4:eight";
 
-			var @base = new SampleDescendant { Value = "one", Value2 = "three", Value3 = "fife", Value4 = "seven" };
-			var changed = new SampleDescendant { Value = "one", Value2 = "four", Value3 = "fife", Value4 = "eight" };
+			var @base = new SampleDescendant { Value = "one", Value2 = "three", Value3 = "five", Value4 = "seven" };
+			var changed = new SampleDescendant { Value = "one", Value2 = "four", Value3 = "five", Value4 = "eight" };
 
 			var ret = Merger.Instance.Partial.Diff(@base, changed);
 
