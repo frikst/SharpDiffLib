@@ -1,0 +1,21 @@
+{
+  "Title": "Mr.",
+  "FirstName": "Anita",
+  "LastName": "Strosin",
+  "Email": "Oleta_Littel@hotmail.com",
+  "Phone": "658-930-8694 x7990",
+  "Gender": "Male",
+  "Age": 44,
+  "Company": "DuBuque, Grant and Abbott",
+  "JobTitle": "Dynamic Markets Developer",
+  "CreditCardNumber": "4064949451712",
+  "Address": {
+    "Street": "Melyssa Ports",
+    "StreetNumber": "577",
+    "City": "Littleborough",
+    "County": "Berkshire",
+    "State": "Arkansas",
+    "ZipCode": "45554-2129",
+    "Country": "Uzbekistan"
+  }
+}
